@@ -5,6 +5,7 @@ Stay alive from the red dots!
 <img width="1422" height="695" alt="Screenshot 2026-12-11 at 7 27 59 PM" src="https://github.com/user-attachments/assets/67702c17-9382-4187-8569-3bc879d7ebf5" />
 
 Link to Repo: https://github.com/rushil0077/DecemberJam
+
 Link to Live Game: https://rushil0077.github.io/DecemberJam/
 
 - A browser based game where you use WASD or the arrow keys to move Blue (Main Character) around.
