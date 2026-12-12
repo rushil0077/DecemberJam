@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tiny Arena</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <h2>Tiny Arena</h2>
+            <hr>
+            <ul>
+                <li>Move using WASD or arrow keys.</li>
+                <li>A new ball appears every 5 seconds.</li>
+                <li>The arena continuously gets smaller.</li>
+                <li>New balls keep coming and get faster.</li>
+                <li>Touching a red ball ends the game.</li>
+            </ul>
+
+            <hr>
+
+            <button id="play">Play Game</button>
+            <button id="playExtreme">Extreme Mode</button>
+        </div>
+    </div>
+
+    <h1>Tiny Arena</h1>
+
+    <p>Move with WASD or arrow keys. Don't touch the balls.</p>
+
+    <div class="stats">
+        Time: <span id="score">0.0</span>s
+    </div>
+
+    <div class="game-container">
+        <canvas id="game"></canvas>
+    </div>
+
+    <p id="message">Press Start to play</p>
+
+    <div class="buttons">
+        <button id="start">Normal Mode</button>
+        <button id="extreme">Extreme Mode</button>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
